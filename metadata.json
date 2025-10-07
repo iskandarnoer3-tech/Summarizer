@@ -1,0 +1,5 @@
+{
+  "name": "Summary article",
+  "description": "A web application that uses the Gemini API to analyse academic articles, providing structured, in-depth analysis for researchers and students. All output is in formal British English.",
+  "requestFramePermissions": []
+}
